@@ -1,21 +1,71 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Política de privacidad | Ecos del Omniverso</title><style>body{font:17px/1.6 system-ui,sans-serif;max-width:680px;margin:0 auto;padding:32px 20px 64px;color:#1d2230;background:#fbfaf7}h1{font-size:1.8em;line-height:1.2;margin-bottom:.3em}h2{font-size:1.15em;margin:1.8em 0 .3em}.f{color:#666c7c}a{color:#1f4fb0}li{margin:.4em 0}nav{margin-bottom:28px}nav a{margin-right:18px}.b{display:inline-block;background:#1f4fb0;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none}@media(prefers-color-scheme:dark){body{background:#12141c;color:#e4e7f0}a{color:#8fb4ff}.b{color:#fff}.f{color:#9aa1b4}}</style></head><body><nav><a href="index.html">Inicio</a><a href="privacidad.html">Privacidad</a><a href="borrar-cuenta.html">Borrar cuenta</a></nav><h1>Política de privacidad</h1><p class=f>Ecos del Omniverso<br>Última actualización: 30 de diciembre de 2026</p>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Política de privacidad | Ecos del Omniverso</title><meta name="description" content="RPG roguelike por turnos para Android: cuatro héroes y 16 mundos, cada uno con su propia ley."><meta name="theme-color" content="#14111d"><meta property="og:title" content="Política de privacidad | Ecos del Omniverso"><meta property="og:description" content="RPG roguelike por turnos para Android: cuatro héroes y 16 mundos, cada uno con su propia ley."><meta property="og:image" content="https://matiasvelasquezcorrea.github.io/ecos-del-omniverso/compartir.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="icono.png"><style>
+@font-face{font-family:Titulo;src:url(titulo.ttf);font-display:swap}
+@font-face{font-family:Letra;src:url(letra.ttf);font-display:swap}
+:root{color-scheme:dark;--noche:#14111d;--velo:#201a2e;--linea:#3b3150;--papel:#ece5d6;--suave:#b5abbd;--farol:#f5ab55}
+*{box-sizing:border-box}
+body{margin:0;background:var(--noche);color:var(--papel);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:Titulo,Georgia,serif;font-weight:700;line-height:1.15;text-wrap:balance;margin:0}
+p{margin:.7em 0;text-wrap:pretty}
+a{color:var(--farol);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--farol);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:4px 26px;padding:10px 20px;max-width:1120px;margin:0 auto}
+nav a{font:19px/1 Letra,Georgia,serif;padding:12px 0;color:var(--papel);text-decoration:none}
+nav a:hover,nav a[aria-current]{color:var(--farol)}
+.cinta{height:clamp(150px,26vw,300px);background:url(portada.webp) 0 46%/max(100%,760px) auto;border-block:1px solid var(--linea)}
+.hoja{max-width:700px;margin:0 auto;padding:44px 20px 72px}
+.hoja h1{font-size:clamp(1.9rem,6vw,2.7rem);color:var(--farol)}
+.hoja h2{font-size:1.3rem;margin:2em 0 .3em}
+.hoja li{margin:.5em 0}.hoja ul{padding-left:1.2em}
+.hoja li::marker{color:var(--farol)}
+.f{color:var(--suave)}
+.b{display:inline-block;background:var(--farol);color:#241505;padding:13px 22px;border-radius:6px;text-decoration:none;font-weight:650}
+.b:hover{background:#ffc27a}
+.portada{position:relative;overflow:hidden;border-block:1px solid var(--linea)}
+.portada img{width:100%;height:auto}
+.portada div{position:absolute;left:clamp(20px,4vw,64px);top:clamp(16px,3.2vw,52px);max-width:46%}
+.portada h1{font-size:clamp(2rem,5vw,4.6rem);color:#ffe3b0;text-shadow:0 2px 14px #0b0812,0 0 3px #0b0812}
+.ancho{max-width:1120px;margin:0 auto;padding:0 20px}
+.intro{font-size:clamp(1.15rem,2.3vw,1.45rem);line-height:1.55;max-width:36em;margin:48px 0 0}
+.estado{color:var(--suave);margin:14px 0 72px}
+.ancho>h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:22px}
+.grupo{display:grid;grid-template-columns:1.35fr 1fr 1fr 1fr;gap:12px 22px;align-items:end;margin-bottom:84px}
+.grupo figure{margin:0;text-align:center;background:radial-gradient(closest-side,#5d4d80,#14111d00) 50% 42%/100% 84% no-repeat}
+.grupo img{margin:0 auto;height:calc(var(--k)*clamp(230px,31vw,370px));width:auto;max-width:none}
+.grupo figcaption{border-top:1px solid var(--linea);margin-top:14px;padding-top:12px;color:var(--suave)}
+.grupo b{display:block;font:700 1.4rem/1.2 Titulo,Georgia,serif;color:var(--papel)}
+.vistas{display:grid;grid-template-columns:1fr 1fr;gap:34px 24px;margin-bottom:84px}
+.vistas figure{margin:0}
+.vistas img{width:100%;height:auto;border:1px solid var(--linea);border-radius:6px}
+.vistas figcaption{padding-top:10px;color:var(--suave)}
+footer{border-top:1px solid var(--linea);background:var(--velo)}
+footer div{max-width:1120px;margin:0 auto;padding:30px 20px 40px;color:var(--suave)}
+footer p{margin:.3em 0}footer a{margin-right:18px}
+@media(max-width:700px){
+.portada div{position:static;max-width:none;padding:26px 20px 18px}
+.grupo{grid-template-columns:1fr 1fr;gap:34px 12px}
+.grupo img{height:calc(var(--k)*260px)}
+.vistas{grid-template-columns:1fr}}
+</style></head><body><nav><a href="index.html">Inicio</a><a href="privacidad.html" aria-current=page>Privacidad</a><a href="borrar-cuenta.html">Borrar cuenta</a></nav><div class=cinta role=img aria-label="Los cuatro héroes en un acantilado, bajo la tormenta"></div><main class=hoja><h1>Política de privacidad</h1><p class=f>Ecos del Omniverso<br>Última actualización: 31 de diciembre de 2026</p>
 <h2>Quién es responsable</h2>
 <p>Ecos del Omniverso es un juego de Matias Velasquez Correa, desarrollador independiente en Chile. Para cualquier consulta sobre tus datos escribe a <a href="mailto:matias.velasquez.correa1@gmail.com">matias.velasquez.correa1@gmail.com</a>.</p>
 <h2>Si juegas como invitado</h2>
-<p>Tu progreso, tu apodo, los nombres de tus héroes y tus ajustes se guardan solo en tu teléfono. Si abres el ranking o la pantalla de inicio con internet, el juego consulta el servidor: como en cualquier página web, quedan registros técnicos con la dirección IP y la hora. No los uso para saber quién eres.</p>
+<p>Tu progreso, tu apodo y tus ajustes se guardan solo en tu teléfono. Si abres el ranking o la pantalla de inicio con internet, el juego consulta el servidor: como en cualquier página web, quedan registros técnicos con la dirección IP y la hora. No los uso para saber quién eres.</p>
 <h2>Si entras con Google</h2>
 <p>Entrar con Google es opcional. Si lo haces, guardo:</p>
 <ul>
 <li>Los datos básicos que Google entrega al entrar: identificador de la cuenta, correo, nombre y foto de perfil. Los uso solo para reconocerte y responderte. No los muestro a nadie y nunca veo tu contraseña.</li>
-<li>Tu progreso: Ecos, mejoras, runas, bestiario, objetos y universos descubiertos, logros, los nombres que les pones a tus héroes, mejor piso, victorias y partidas, y un identificador al azar que el juego crea en cada teléfono para poder sumar tu progreso.</li>
+<li>Tu progreso: Ecos, mejoras, runas, bestiario, objetos y universos descubiertos, logros, mejor piso, victorias y partidas, y un identificador al azar que el juego crea en cada teléfono para poder sumar tu progreso.</li>
 <li>El apodo que elijas.</li>
 <li>Registros técnicos del servidor, como la dirección IP y la hora de conexión, para que funcione y sea seguro.</li>
 </ul>
+<h2>Si me mandas un reporte</h2>
+<p>El botón Reportar abre tu app de correo con un mensaje que tú revisas y envías. Recibo tu correo, lo que escribas o adjuntes, la versión del juego, el modelo y sistema de tu teléfono y en qué parte ibas. Lo uso para arreglar el juego y responderte. Puedes pedirme que lo borre.</p>
 <h2>Para qué los uso</h2>
 <p>Solo para que tu cuenta, tu progreso en la nube y el ranking funcionen, y para mantenerlos seguros. Lo hago porque tú lo aceptas al entrar con Google. Puedes retirar ese permiso cuando quieras borrando la cuenta: el juego sigue funcionando como invitado.</p>
 <h2>Qué es público</h2>
-<p>Si eliges un apodo y entras con Google, el ranking muestra a los demás tu apodo, mejor piso, victorias y partidas. No uses tu nombre real si no quieres que se vea. Puedo quitar apodos ofensivos.</p>
+<p>Si eliges un apodo y entras con Google, el ranking muestra a los demás tu apodo, mejor piso, victorias y partidas. Nunca muestra tu nombre, foto ni correo de Google. Sin apodo no apareces. No uses tu nombre real si no quieres que se vea. Puedo quitar apodos ofensivos.</p>
 <h2>Qué no hago</h2>
 <p>El juego no tiene anuncios ni compras, no usa herramientas de analítica o seguimiento, no accede a tu ubicación, contactos, cámara o archivos, y no vendo tus datos.</p>
 <h2>Quién más interviene</h2>
@@ -32,4 +82,4 @@
 <h2>Edad</h2>
 <p>El juego está pensado para mayores de 13 años y no busco reunir datos de menores de esa edad. Si crees que un niño creó una cuenta, escríbeme y la borraré.</p>
 <h2>Cambios</h2>
-<p>Si esta política cambia, publicaré aquí la nueva versión con su fecha. Si el cambio es importante, lo avisaré en el juego.</p></body></html>
+<p>Si esta política cambia, publicaré aquí la nueva versión con su fecha. Si el cambio es importante, lo avisaré en el juego.</p></main><footer><div><p><a href="https://www.tiktok.com/@matitohyedev">TikTok</a><a href="https://www.instagram.com/matitohye.dev/">Instagram</a><a href="https://x.com/MatitoHyeDev">X</a><a href="https://www.youtube.com/@matitohyedev">YouTube</a></p><p>Ecos del Omniverso, de Matias Velasquez Correa. Hecho en Chile.</p><p><a href="mailto:matias.velasquez.correa1@gmail.com">matias.velasquez.correa1@gmail.com</a></p></div></footer></body></html>

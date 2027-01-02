@@ -1,2 +1,54 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Inicio | Ecos del Omniverso</title><style>body{font:17px/1.6 system-ui,sans-serif;max-width:680px;margin:0 auto;padding:32px 20px 64px;color:#1d2230;background:#fbfaf7}h1{font-size:1.8em;line-height:1.2;margin-bottom:.3em}h2{font-size:1.15em;margin:1.8em 0 .3em}.f{color:#666c7c}a{color:#1f4fb0}li{margin:.4em 0}nav{margin-bottom:28px}nav a{margin-right:18px}.b{display:inline-block;background:#1f4fb0;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none}@media(prefers-color-scheme:dark){body{background:#12141c;color:#e4e7f0}a{color:#8fb4ff}.b{color:#fff}.f{color:#9aa1b4}}</style></head><body><nav><a href="index.html">Inicio</a><a href="privacidad.html">Privacidad</a><a href="borrar-cuenta.html">Borrar cuenta</a></nav><h1>Ecos del Omniverso</h1><p>Un RPG roguelike por turnos para Android. Cuatro héroes, mapas que cambian en cada expedición y jefes que no perdonan.</p><p>Contacto: <a href='mailto:matias.velasquez.correa1@gmail.com'>matias.velasquez.correa1@gmail.com</a></p></body></html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ecos del Omniverso</title><meta name="description" content="RPG roguelike por turnos para Android: cuatro héroes y 16 mundos, cada uno con su propia ley."><meta name="theme-color" content="#14111d"><meta property="og:title" content="Ecos del Omniverso"><meta property="og:description" content="RPG roguelike por turnos para Android: cuatro héroes y 16 mundos, cada uno con su propia ley."><meta property="og:image" content="https://matiasvelasquezcorrea.github.io/ecos-del-omniverso/compartir.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="icono.png"><style>
+@font-face{font-family:Titulo;src:url(titulo.ttf);font-display:swap}
+@font-face{font-family:Letra;src:url(letra.ttf);font-display:swap}
+:root{color-scheme:dark;--noche:#14111d;--velo:#201a2e;--linea:#3b3150;--papel:#ece5d6;--suave:#b5abbd;--farol:#f5ab55}
+*{box-sizing:border-box}
+body{margin:0;background:var(--noche);color:var(--papel);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:Titulo,Georgia,serif;font-weight:700;line-height:1.15;text-wrap:balance;margin:0}
+p{margin:.7em 0;text-wrap:pretty}
+a{color:var(--farol);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--farol);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:4px 26px;padding:10px 20px;max-width:1120px;margin:0 auto}
+nav a{font:19px/1 Letra,Georgia,serif;padding:12px 0;color:var(--papel);text-decoration:none}
+nav a:hover,nav a[aria-current]{color:var(--farol)}
+.cinta{height:clamp(150px,26vw,300px);background:url(portada.webp) 0 46%/max(100%,760px) auto;border-block:1px solid var(--linea)}
+.hoja{max-width:700px;margin:0 auto;padding:44px 20px 72px}
+.hoja h1{font-size:clamp(1.9rem,6vw,2.7rem);color:var(--farol)}
+.hoja h2{font-size:1.3rem;margin:2em 0 .3em}
+.hoja li{margin:.5em 0}.hoja ul{padding-left:1.2em}
+.hoja li::marker{color:var(--farol)}
+.f{color:var(--suave)}
+.b{display:inline-block;background:var(--farol);color:#241505;padding:13px 22px;border-radius:6px;text-decoration:none;font-weight:650}
+.b:hover{background:#ffc27a}
+.portada{position:relative;overflow:hidden;border-block:1px solid var(--linea)}
+.portada img{width:100%;height:auto}
+.portada div{position:absolute;left:clamp(20px,4vw,64px);top:clamp(16px,3.2vw,52px);max-width:46%}
+.portada h1{font-size:clamp(2rem,5vw,4.6rem);color:#ffe3b0;text-shadow:0 2px 14px #0b0812,0 0 3px #0b0812}
+.ancho{max-width:1120px;margin:0 auto;padding:0 20px}
+.intro{font-size:clamp(1.15rem,2.3vw,1.45rem);line-height:1.55;max-width:36em;margin:48px 0 0}
+.estado{color:var(--suave);margin:14px 0 72px}
+.ancho>h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:22px}
+.grupo{display:grid;grid-template-columns:1.35fr 1fr 1fr 1fr;gap:12px 22px;align-items:end;margin-bottom:84px}
+.grupo figure{margin:0;text-align:center;background:radial-gradient(closest-side,#5d4d80,#14111d00) 50% 42%/100% 84% no-repeat}
+.grupo img{margin:0 auto;height:calc(var(--k)*clamp(230px,31vw,370px));width:auto;max-width:none}
+.grupo figcaption{border-top:1px solid var(--linea);margin-top:14px;padding-top:12px;color:var(--suave)}
+.grupo b{display:block;font:700 1.4rem/1.2 Titulo,Georgia,serif;color:var(--papel)}
+.vistas{display:grid;grid-template-columns:1fr 1fr;gap:34px 24px;margin-bottom:84px}
+.vistas figure{margin:0}
+.vistas img{width:100%;height:auto;border:1px solid var(--linea);border-radius:6px}
+.vistas figcaption{padding-top:10px;color:var(--suave)}
+footer{border-top:1px solid var(--linea);background:var(--velo)}
+footer div{max-width:1120px;margin:0 auto;padding:30px 20px 40px;color:var(--suave)}
+footer p{margin:.3em 0}footer a{margin-right:18px}
+@media(max-width:700px){
+.portada div{position:static;max-width:none;padding:26px 20px 18px}
+.grupo{grid-template-columns:1fr 1fr;gap:34px 12px}
+.grupo img{height:calc(var(--k)*260px)}
+.vistas{grid-template-columns:1fr}}
+</style></head><body><nav><a href="index.html" aria-current=page>Inicio</a><a href="privacidad.html">Privacidad</a><a href="borrar-cuenta.html">Borrar cuenta</a></nav><main><header class=portada><div><h1>Ecos del Omniverso</h1></div><picture><source media="(max-width:700px)" srcset="portada_movil.webp"><img src="portada.webp" alt="Los cuatro héroes en un acantilado frente al Señor del Umbral" width=1920 height=1080></picture></header>
+<div class=ancho><p class=intro>Un portero, una farolera, un sastre y una aguatera. No son elegidos: estaban trabajando la noche en que se abrió el Umbral. Ahora tienen que recorrer el Omniverso, y tú les das las órdenes.</p>
+<p class=estado>RPG roguelike por turnos para Android. Muy pronto en Google Play.</p>
+<h2>Los cuatro del Umbral</h2><div class=grupo><figure style="--k:0.950"><img src="dintel.webp" alt="Dintel" width=499 height=697 loading=lazy><figcaption><b>Dintel</b>El portero</figcaption></figure><figure style="--k:1.000"><img src="ascua.webp" alt="Ascua" width=299 height=734 loading=lazy><figcaption><b>Ascua</b>La farolera</figcaption></figure><figure style="--k:0.845"><img src="quedo.webp" alt="Quedo" width=268 height=620 loading=lazy><figcaption><b>Quedo</b>El sastre</figcaption></figure><figure style="--k:0.845"><img src="noria.webp" alt="Noria" width=346 height=620 loading=lazy><figcaption><b>Noria</b>La aguatera</figcaption></figure></div>
+<h2>Así se juega</h2><div class=vistas><figure style="--k:0.981"><img src="puertas.webp" alt="Al empezar cada zona eliges entre dos mundos, y cada mundo trae su ley." width=1280 height=720 loading=lazy><figcaption>Al empezar cada zona eliges entre dos mundos, y cada mundo trae su ley.</figcaption></figure><figure style="--k:0.981"><img src="mapa.webp" alt="El mapa cambia en cada expedición. Tú decides el camino." width=1280 height=720 loading=lazy><figcaption>El mapa cambia en cada expedición. Tú decides el camino.</figcaption></figure><figure style="--k:0.981"><img src="pelea.webp" alt="Combates por turnos: envenena, quema, congela y maldice." width=1280 height=720 loading=lazy><figcaption>Combates por turnos: envenena, quema, congela y maldice.</figcaption></figure><figure style="--k:0.981"><img src="jefe.webp" alt="Al final de cada zona espera un jefe. Este es Basalto." width=1280 height=720 loading=lazy><figcaption>Al final de cada zona espera un jefe. Este es Basalto.</figcaption></figure></div></div></main><footer><div><p><a href="https://www.tiktok.com/@matitohyedev">TikTok</a><a href="https://www.instagram.com/matitohye.dev/">Instagram</a><a href="https://x.com/MatitoHyeDev">X</a><a href="https://www.youtube.com/@matitohyedev">YouTube</a></p><p>Ecos del Omniverso, de Matias Velasquez Correa. Hecho en Chile.</p><p><a href="mailto:matias.velasquez.correa1@gmail.com">matias.velasquez.correa1@gmail.com</a></p></div></footer></body></html>
